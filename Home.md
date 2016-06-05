@@ -5,13 +5,13 @@ Srcalyzer is a grading server. It is designed to allow educators to upload unit 
 
 ##Design
 One type of account. Each account can possibly have boolean flags set to allow administrator or educator privileges.
-It should be possible to to have an assignment that is strictly used as a submission tool.
+It should be possible to to have an assignment that is strictly used as a submission tool.  It should also be possible to have a single user with multiple flags set to    true    , ie. one user who is both an administrator and an educator.
 
 ###User Permissions
 Administrators will have the ability create users and also to turn users into administrators or educators.
 Educators will be able to create courses and modify what users are assigned/enrolled/subscribed to courses that they have created.
-Users will be able to subscribe to courses with a course ID.
-Educators will be able to assign Teaching Assistant or Assistant Educator permissions
+Users will be able to subscribe to courses with a course ID generated for and provided by the educator of the course.
+Educators will be able to assign Teaching Assistant or Assistant Educator permissions to other users.
 
 ###Suggestions
 Teachers should be able to control user enrollment in their courses.
@@ -24,4 +24,4 @@ Ability for educators to weight the value of different groups of tests.
 ###Bonus Features
 Functionality for pulling code from repositories for testing.
 Annotations in the educator submitted unit tests can determine grading weights for different tests.
-Plugins written for popular IDEs (intellij eclipse) that will automatically submit to a srcalyzer server.
+Plugins written for popular IDEs (Intellij, Eclipse, etc.) that will automatically submit to a Srcalyzer server.
