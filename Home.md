@@ -5,7 +5,7 @@ Srcalyzer is a grading server. It is designed to allow educators to upload unit 
 
 ##Design
 One type of account. Each account can possibly have boolean flags set to allow administrator or educator privileges.
-It should be possible to to have an assignment that is strictly used as a submission tool.  It should also be possible to have a single user with multiple flags set to    true    , ie. one user who is both an administrator and an educator.
+It should be possible to to have an assignment that is strictly used as a submission tool.  It should also be possible to have a single user with multiple flags set to 'true', ie. one user who is both an administrator and an educator.
 
 ###User Permissions
 Administrators will have the ability create users and also to turn users into administrators or educators.
